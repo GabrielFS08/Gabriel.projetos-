@@ -20,6 +20,9 @@ uv sync
 - Numpy
 - pyautogui
 - sklearn
+- SQLAlchemy
+
 ## Ferramentas usadas:
 - PowerBI
 - VScode
+- PgAdmin
