@@ -29,6 +29,7 @@ pathspec==1.1.1
 platformdirs==4.10.0
 plotly==6.7.0
 prompt_toolkit==3.0.52
+psycopg[binary]>=3.2
 psutil==7.2.2
 pure_eval==0.2.3
 PyAutoGUI==0.9.54
@@ -46,6 +47,7 @@ requests==2.34.2
 ruff==0.16.5
 scikit-learn==1.9.0
 scipy==1.17.1
+SQLAlchemy>=2.1.9
 six==1.17.0
 stack-data==0.6.3
 threadpoolctl==3.6.0
